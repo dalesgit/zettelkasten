@@ -1,0 +1,7 @@
+REM Thu 2026 AT 12:00 DURATION 1:00 MSG Healing Mass %b
+REM Tue 2026 AT 10:30 MSG LA Fitness %b
+REM Fri 2026 AT 11:00 MSG LA Fitness %b
+REM Sat 15 2026 AT 9:30 DURATION 2:30 SPECIAL COLOR 0 128 255 Morning of Prayer 2½ hours %b%
+REM Friday 15 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Poetry Discussion Group? %b%
+REM Friday 1 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Poetry Discussion Group? %b%
+REM Friday 8 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Faith in the Public Square %b%
