@@ -33,7 +33,7 @@ REM Sep 30 2026 AT 12:30 DURATION 1:00 MSG Linda for spiritual direction %b
 REM Dec 02 2026 AT 14:30 DURATION 1:00 MSG Linda for spiritual direction %b
 
 ; Dermatology
-REM Dec 17 2026 AT 14:30 DURATION 1:00 MSG Suncoast Dermatology %b
+REM Dec 17 2026 AT 14:30 DURATION 1:00 SPECIAL COLOR 0 255 0 Suncoast Dermatology %b
 
 
 ; Other
