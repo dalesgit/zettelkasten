@@ -36,7 +36,7 @@ MSG Next new moon: [mon(moondate(0))] [day(moondate(0))], [year(moondate(0))].%"
 REM Sun Nov 24 MSG MP and I lead Forum
 ;REM Easter: [mon(easterdate(2025))] [day(easterdate(2025))], [year(easterdate(2025))] MSG Easter Sunday
 ;REM Good Friday: [mon(easterdate(2025)-2)] [day(easterdate(2025)-2)], [year(easterdate(2025)-2)] MSG Good Friday
-;REM  [trigger(easterdate()-2)] MSG Good Friday
+;REM  [trigger(easterdate()-2)] MSG Good Friday %b%
 REM Nov 28 2024 +14 AT 10:00  MSG DH celebrate and preach %b
 REM Nov 28 2024 +14 MSG Turkey dinner at church %b
-REM Nov 27 2024 +3 AT 10:45 MSG Humphrey follow-up
+REM Nov 27 2024 +3 AT 10:45 MSG Humphrey follow-up %b%
