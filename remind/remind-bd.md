@@ -48,7 +48,7 @@ REM Nov 14 +2 MSG Emma Birthday %b%
 REM Nov 22 +2 MSG George died %b%
 REM Dec 08 +2 MSG Dale Ordination %b%
 REM Dec 09 +2 MSG DCH + MPS wedding %b%
-REM Dec 16 +2 MSG Kay Okutani funeral %b%
+;REM Dec 16 +2 MSG Kay Okutani funeral %b%
 REM Dec 18 +2 MSG Mary Jean's Birthday %b%
 REM Dec 19 +2 MSG George Detailer birthday %b%
 REM Dec 28 +2 MSG Lydia's birthday %b%
