@@ -1,3 +1,4 @@
+INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-2027.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-cal.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-cal2.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-bd.md
@@ -41,3 +42,4 @@ REM [moondate(0)] SPECIAL MOON 0 -1 -1 [moontime(0)]
 REM [moondate(1)] SPECIAL MOON 1 -1 -1 [moontime(1)]
 REM [moondate(2)] SPECIAL MOON 2 -1 -1 [moontime(2)]
 REM [moondate(3)] SPECIAL MOON 3 -1 -1 [moontime(3)]
+;

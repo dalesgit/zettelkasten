@@ -1,8 +1,8 @@
 DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-bd.md
-;DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind.md
+DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-2027.md
 DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-cal.md
 DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-cal2.md
-;DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-bd.md
+DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-bd.md
 DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-drs.md
 DO /data/data/com.termux/files/home/storage/Documents/Repositories/zettelkasten/remind/remind-lit.md
 SET
