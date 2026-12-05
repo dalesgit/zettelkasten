@@ -1,6 +1,8 @@
 ---
 created: 2026-02-01T06:06:33 (UTC -05:00)
-tags: [sfgnews,sfglocal]
+tags:
+- sfgnews
+- sfglocal
 source: https://www.sfgate.com/bayarea/article/sf-dolores-park-ice-rally-21325277.php
 author: Olivia Hebert
 _organized: true
@@ -8,10 +10,12 @@ _organized: true
 
 # 'This isn't America anymore': Thousands rally against ICE in SF park
 
-> ## Excerpt
+> # Excerpt
+>
 > On Friday, tens of thousands rallied in Dolores Park to protest against escalating federal immigration enforcement actions in Minnesota.
 
----
+------------------------------------------------------------------------
+
 Students poured into Dolores Park on Friday afternoon, sporting baggy pants, backpacks and [protest](https://www.sfgate.com/politics/article/thousands-march-sf-protest-california-ice-raids-20369532.php) signs as they joined thousands of workers and organizers for a national day of action demanding [Immigration Customs and Enforcement](https://www.sfgate.com/bayarea/article/bay-area-faith-leaders-sf-ice-field-office-protest-21246657.php) agents be removed from communities nationwide. A drum circle pulsed through the crowd — with maracas shaking and a cowbell clanging — as teens waved signs bearing cheeky slogans like, “We are skipping our lessons to teach you one,” “End the ICE age,” and “Sex is good but have you ever tried f—-ing the system?” Cars passing the park honked in support while chants of “Minnesota to the Bay ICE ICE go away” rippled across the hillside, driven by impassioned local labor and student organizers from a makeshift stage near the base of the park.
 
 The San Francisco rally was held at 1 p.m., and was the result of separate efforts by city students and the Bay Area chapter for the [Party for Socialism and Liberation](https://www.instagram.com/p/DUBxSPxjogT/?igsh=NTc4MTIwNjQ2YQ==) (PSL). The demonstration was in solidarity with mass protests in Minnesota, where students and workers launched a statewide shutdown under the banner of “no work, no school, no shopping” — a call to temporarily halt businesses, classrooms and city life in light of not only the detainment of U.S. citizens and noncitizens at the hands of ICE, but the fatal shootings of Renee Good and Alex Pretti by agents deployed in Minneapolis. 
@@ -36,17 +40,11 @@ Article continues below this ad
 
 “There are thousands of businesses closing around the Bay Area and around the country, thousands of people out here,” Mahajan said. “People are fed up. Enough is enough, and it’s time to shut it down.” 
 
-### 
-
-Don't let Google decide who you trust.
+## Don't let Google decide who you trust.
 
 Make SFGATE a preferred source so your search results prioritize writing by actual people, not AI.
 
-[
-
-Add Preferred Source
-
-](https://www.google.com/preferences/source?q=sfgate.com)
+[Add Preferred Source](https://www.google.com/preferences/source?q=sfgate.com)
 
 Mahajan also pointed to past organizing in the region — including efforts to block immigration raids, and shut down ICE offices and court buildings — as proof of what coordinated action can achieve. 
 
@@ -106,13 +104,11 @@ Adam Pardee/For SFGATE
 
 Other students echoed that sense of urgency. Sienna Magenau, 17, a student at Tamalpais High School in Mill Valley, said she and classmates had been learning about recent immigration enforcement actions through a school-based social justice program and decided to attend together to show “youth support.” Meanwhile, Desmond Cimo, 16, a student at Wallenberg High School who was hanging off of a Dolores Street sign with the slogan, “Abolish ICE,” told SFGATE that he’d joined the walk out with friends from other schools. He encouraged his fellow students to mobilize.
 
-“Be safe and be smart, but do come,” he said. “We need as many people \[as possible\]. We need to get these fascists out of our f—-ing system.”   
-Longtime Bay Area resident, Judy, 70, attended the rally wearing an inflatable frog suit inspired by Portland-based ICE protests. She said she felt compelled to attend despite other obligations.
+“Be safe and be smart, but do come,” he said. “We need as many people [as possible]. We need to get these fascists out of our f—-ing system.”  Longtime Bay Area resident, Judy, 70, attended the rally wearing an inflatable frog suit inspired by Portland-based ICE protests. She said she felt compelled to attend despite other obligations.
 
 “There’s nothing more important than this,” Judy said. “People are being killed. People are being injured and brutalized. They’re taking away all of our rights .”
 
-Judy, who said she has lived in the Bay Area her entire life, said recent events motivated her to continue protesting.  
-“This isn’t America anymore,” she said. “Freedom of speech is being squashed. We have to come out.”
+Judy, who said she has lived in the Bay Area her entire life, said recent events motivated her to continue protesting. “This isn’t America anymore,” she said. “Freedom of speech is being squashed. We have to come out.”
 
 Jan 30, 2026
 
