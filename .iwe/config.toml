@@ -48,7 +48,7 @@ rule_token_count = 3
 link_format = "wiki"
 
 [search]
-# detected: 173026 stopword hits for english, 12423 for the next language
+# detected: 173027 stopword hits for english, 12424 for the next language
 language = "english"
 
 [templates.default]
