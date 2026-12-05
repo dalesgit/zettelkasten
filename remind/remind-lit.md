@@ -28,3 +28,6 @@ REM [trigger(easterdate(today())-46)] +1 SPECIAL COLOR 255 0 0 Ash Wednesday %b
 REM [(easterdate($Uy)+1)] +1 SPECIAL COLOR 255 0 0 Easter Monday %b
 REM [(easterdate($Uy)+39)] +1 SPECIAL COLOR 255 0 0 Ascension Day %b
 REM [(easterdate($Uy)+49)] +1 SPECIAL COLOR 255 0 0 Day of Pentecost %b
+REM Dec 26 2026 +2 AT 17:00 SPECIAL COLOR 128 128 255 DH Celebrate %b%
+REM Dec 27 2026 +2 AT 10:00 SPECIAL COLOR 128 128 255 DH Celebrate %b%
+REM Dec 27 2026 +2 AT 15:00 SPECIAL COLOR 255 0 150 Funeral for Betty's husband %b%

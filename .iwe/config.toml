@@ -19,15 +19,15 @@ refs_text = "preserve"
 wiki_link_path = "short"
 
 [markdown.formatting]
-# detected: 1118 breaks use trailing spaces vs 443 backslash
+# detected: 1120 breaks use trailing spaces vs 443 backslash
 line_break_style = "spaces"
 # detected: 923 of 1200 ordered list items indent content to column 3
 ordered_list_content_indent = 3
-# detected: 1561 hard line breaks (443 backslash, 1118 trailing spaces)
+# detected: 1563 hard line breaks (443 backslash, 1120 trailing spaces)
 preserve_line_breaks = true
 # detected: 408 of 1887 files contain runs of blank lines
 preserve_newlines = true
-# detected: 1065 of 1109 thematic breaks are 3 characters long
+# detected: 1066 of 1109 thematic breaks are 3 characters long
 rule_token_count = 3
 
 [djot]
@@ -48,7 +48,7 @@ rule_token_count = 3
 link_format = "wiki"
 
 [search]
-# detected: 173026 stopword hits for english, 12423 for the next language
+# detected: 173027 stopword hits for english, 12424 for the next language
 language = "english"
 
 [templates.default]
