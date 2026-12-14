@@ -7,5 +7,6 @@
   "enabledCssSnippets": [
     "myfont"
   ],
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": true
 }
