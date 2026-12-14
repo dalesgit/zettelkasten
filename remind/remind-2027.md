@@ -8,3 +8,4 @@ REM Friday 1 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Poetry Discussion Group? %
 REM Friday 8 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Faith in the Public Square %b%
 REM Dec 07 2026 +2 AT 15:00 SPECIAL COLOR 0 128 255 LokeyKia servicing %b%
 REM Dec 07 2026 AT 09:30 MSG LA Fitness %b
+REM Sat 15 2027 AT 9:30 DURATION 2:30 SPECIAL COLOR 0 128 255 Morning of Prayer 2½ hours %b%
