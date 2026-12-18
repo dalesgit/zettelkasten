@@ -9,3 +9,6 @@ REM Friday 8 2026 +2 AT 13:00 SPECIAL COLOR 0 128 255 Faith in the Public Square
 REM Dec 07 2026 +2 AT 15:00 SPECIAL COLOR 0 128 255 LokeyKia servicing %b%
 REM Dec 07 2026 AT 09:30 MSG LA Fitness %b
 REM Sat 15 2027 AT 9:30 DURATION 2:30 SPECIAL COLOR 0 128 255 Morning of Prayer 2½ hours %b%
+REM Dec 24 2026 AT 18:30 DURATION 1:00  SPECIAL COLOR 0 128 255 Carols at Holy Spirit Old Catholic %b
+REM Dec 25 2026 AT 10:00 DURATION 1:00  SPECIAL COLOR 0 128 255 Mass at St. Alfred's (w Diane?) %b
+REM Dec 22 2026 AT 17:30 DURATION 1:00  SPECIAL COLOR 0 128 255 Party at Jo Anderson's %b
