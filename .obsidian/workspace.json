@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homepage.md",
+                "file": "remind/remind-2027.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Homepage"
+              "title": "remind-2027"
             }
           }
         ]
@@ -199,12 +199,22 @@
             "state": {
               "type": "todo",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "ce5e55af2c333f1c",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
               "icon": "checkmark",
               "title": "Todo List"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -224,10 +234,12 @@
       "obsidian-read-it-later:ReadItLater: Create from clipboard": false,
       "periodic-notes:Open today": false,
       "notebook-navigator:Notebook Navigator": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "dashboard-navigator:Open dashboard navigator": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0843a7f389e7e34f",
+  "active": "04e0a9420b039a3a",
   "lastOpenFiles": [
     "Homepage.md",
     "vigil-sermon-draft.md",
