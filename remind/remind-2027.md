@@ -12,3 +12,5 @@ REM Sat 15 2027 AT 9:30 DURATION 2:30 SPECIAL COLOR 0 128 255 Morning of Prayer 
 REM Dec 24 2026 AT 18:30 DURATION 1:00  SPECIAL COLOR 0 128 255 Carols at Holy Spirit Old Catholic %b
 REM Dec 25 2026 AT 10:00 DURATION 1:00  SPECIAL COLOR 0 128 255 Mass at St. Alfred's (w Diane?) %b
 REM Dec 22 2026 AT 17:30 DURATION 1:00  SPECIAL COLOR 0 128 255 Party at Jo Anderson's %b
+REM Dec 25 2026 SPECIAL COLOR 0 128 255 possible arrival of Amy & Patch %b
+REM Dec 26 2026  SPECIAL COLOR 0 128 255 possible arrival of Sean & Jolene %b
