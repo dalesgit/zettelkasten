@@ -47,3 +47,6 @@ REM Oct 05 2026 AT 09:15  SPECIAL COLOR 0 0 255 follow-up with Davis (for MPS) %
 REM Sep 29 2026 AT 14:30  SPECIAL COLOR 0 0 255 cataract surgery (for MPS) %b
 REM Oct 06 2026   SPECIAL COLOR 0 0 255 possible cataract surgery (for MPS) %b
 REM Dec 17 2026 AT 14:30 DURATION 1:00 SPECIAL COLOR 0 0 255 Suncoast Dermatology %b
+REM Dec 29 2026 AT 10:15 DURATION 1:00 SPECIAL COLOR 0 0 255 Retina Specialists %b
+REM Dec 29 2026 AT 09:00 DURATION 1:00 SPECIAL COLOR 0 0 255 Dave at gym %b
+REM Dec 28 2026 AT 09:00 DURATION 1:00 SPECIAL COLOR 0 0 255 Dave at gym %b
