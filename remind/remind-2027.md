@@ -14,3 +14,5 @@ REM Dec 25 2026 AT 10:00 DURATION 1:00  SPECIAL COLOR 0 128 255 Mass at St. Alfr
 REM Dec 22 2026 AT 17:30 DURATION 1:00  SPECIAL COLOR 0 128 255 Party at Jo Anderson's %b
 REM Dec 25 2026 SPECIAL COLOR 0 128 255 possible arrival of Amy & Patch %b
 REM Dec 26 2026  SPECIAL COLOR 0 128 255 possible arrival of Sean & Jolene %b
+REM Jan 05 2027  SPECIAL COLOR 0 128 255 Dinner with Gills Hoopers %b
+REM Jan 06 2027  SPECIAL COLOR 0 128 255 Dinner with Agostino & Barbara (need R) %b
