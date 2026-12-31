@@ -5,7 +5,7 @@ INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-bd.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-drs.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/remind-lit.md
 INCLUDE /home/dale/Repositories/zettelkasten/remind/lunar-eclipses.rem
-INCLUDE /home/dale/Repositories/zettelkasten/remind/seasons.rem
+;INCLUDE /home/dale/Repositories/zettelkasten/remind/seasons.rem
 INCLUDE /home/dale/Repositories/zettelkasten/remind/solar-eclipses.rem
 SET Week_2 8
 SET Week_3 15
