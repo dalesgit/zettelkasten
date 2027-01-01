@@ -18,3 +18,4 @@ REM Jan 05 2027  SPECIAL COLOR 0 128 255 Dinner with Gills Hoopers %b
 REM Jan 07 2027  SPECIAL COLOR 0 128 255 Dinner with Agostino & Barbara (need R) %b
 REM Jul 03 2027 *1 UNTIL JUL 08 2027 SPECIAL COLOR 255 0 150 Lagoon Tower, Honolulu %b
 REM Jul 08 2027 *1 UNTIL JUL 13 2027 SPECIAL COLOR 255 0 150 Kohala Suites, Waikoloa %b
+REM Jan 1 2027 AT 17:30 DURATION 1:00 MSG Dinner with Zandy & Ellen 
